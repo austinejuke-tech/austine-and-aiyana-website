@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Challenges | Learn HTML</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Learn HTML <span>with Austine & Aiyana</span></a>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="lesson1.html">Lessons</a>
+      <a href="practice.html" class="active">Practice</a>
+      <a href="about.html">About & Reflection</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>HTML Lessons</h3>
+      <ul>
+        <li><a href="lesson1.html">Lesson 1: What is HTML?</a></li>
+        <li><a href="lesson2.html">Lesson 2: Basic HTML Structure</a></li>
+        <li><a href="lesson3.html">Lesson 3: Headings & Paragraphs</a></li>
+        <li><a href="lesson4.html">Lesson 4: HTML Attributes</a></li>
+        <li><a href="lesson5.html">Lesson 5: Text Formatting</a></li>
+        <li><a href="lesson6.html">Lesson 6: Quotations & Citations</a></li>
+        <li><a href="lesson7.html">Lesson 7: Links & Images</a></li>
+      </ul>
+    </aside>
+    <main class="content">
+      <h1>HTML Coding Practice Challenges</h1>
+      <p>Type your HTML code into each box below and click <strong>"Check & Run Code"</strong> to test your answer live!</p>
+      <div id="score-counter" class="score-badge">Score: 0 / 5 Completed</div>
+
+      <!-- Exercise 1 -->
+      <div class="card">
+        <h3>Exercise 1: Create Your First Heading & Paragraph</h3>
+        <p>Write an <code>&lt;h1&gt;</code> heading that says <strong>My Personal Profile</strong> and a paragraph (<code>&lt;p&gt;</code>) below it.</p>
+        <textarea id="ex1-input" class="code-editor" placeholder="Type your HTML code here..."></textarea>
+        <div class="action-buttons">
+          <button class="run-btn" onclick="checkExercise(1)">▶ Check & Run Code</button>
+        </div>
+        <div id="ex1-feedback"></div>
+        <div class="box-label">Your Live Output:</div>
+        <div id="ex1-preview" class="output-box"></div>
+      </div>
+
+      <!-- Exercise 2 -->
+      <div class="card">
+        <h3>Exercise 2: Format Important Words</h3>
+        <p>Write a sentence with <em>italic</em> (<code>&lt;em&gt;</code>) and <strong>bold</strong> (<code>&lt;strong&gt;</code>) text.</p>
+        <textarea id="ex2-input" class="code-editor" placeholder="Type your HTML code here..."></textarea>
+        <div class="action-buttons">
+          <button class="run-btn" onclick="checkExercise(2)">▶ Check & Run Code</button>
+        </div>
+        <div id="ex2-feedback"></div>
+        <div class="box-label">Your Live Output:</div>
+        <div id="ex2-preview" class="output-box"></div>
+      </div>
+
+      <!-- Exercise 3 -->
+      <div class="card">
+        <h3>Exercise 3: Add a Tooltip Attribute</h3>
+        <p>Create a <code>&lt;p&gt;</code> tag with a <code>title="Great job!"</code> attribute.</p>
+        <textarea id="ex3-input" class="code-editor" placeholder="Type your HTML code here..."></textarea>
+        <div class="action-buttons">
+          <button class="run-btn" onclick="checkExercise(3)">▶ Check & Run Code</button>
+        </div>
+        <div id="ex3-feedback"></div>
+        <div class="box-label">Your Live Output:</div>
+        <div id="ex3-preview" class="output-box"></div>
+      </div>
+
+      <!-- Exercise 4 -->
+      <div class="card">
+        <h3>Exercise 4: Display a Short Quote</h3>
+        <p>Use the <code>&lt;q&gt;</code> tag to wrap a short quote inside a paragraph.</p>
+        <textarea id="ex4-input" class="code-editor" placeholder="Type your HTML code here..."></textarea>
+        <div class="action-buttons">
+          <button class="run-btn" onclick="checkExercise(4)">▶ Check & Run Code</button>
+        </div>
+        <div id="ex4-feedback"></div>
+        <div class="box-label">Your Live Output:</div>
+        <div id="ex4-preview" class="output-box"></div>
+      </div>
+
+      <!-- Exercise 5 -->
+      <div class="card">
+        <h3>Exercise 5: Create a Clickable Link</h3>
+        <p>Write an anchor tag (<code>&lt;a&gt;</code>) linking to <code>index.html</code>.</p>
+        <textarea id="ex5-input" class="code-editor" placeholder="Type your HTML code here..."></textarea>
+        <div class="action-buttons">
+          <button class="run-btn" onclick="checkExercise(5)">▶ Check & Run Code</button>
+        </div>
+        <div id="ex5-feedback"></div>
+        <div class="box-label">Your Live Output:</div>
+        <div id="ex5-preview" class="output-box"></div>
+      </div>
+
+      <div class="lesson-nav">
+        <a href="lesson7.html" class="btn">&larr; Back to Lesson 7</a>
+        <a href="about.html" class="btn">About & Reflection &rarr;</a>
+      </div>
+    </main>
+
+  </div>
+
+  <footer>
+    &copy; 2026-2027 WEBSITE MADE BY Austine Bataoil & Aiyana Pascua | Grade 10 - Scorpius
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
