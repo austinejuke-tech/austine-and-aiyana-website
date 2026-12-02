@@ -1,0 +1,8 @@
+{
+  "name": "austine-and-aiyana-website",
+  "version": "1.0.0",
+  "description": "HTML Learning Website by Austine & Aiyana",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
